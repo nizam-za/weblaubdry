@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>FreshLaundry Express - Laundry Cepat 2 Jam</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">FreshLaundry <span>EXPRESS</span></div>
+            <div class="menu-icon" id="menuIcon">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#services">Layanan Express</a></li>
+                <li><a href="#calculator">Estimasi Cepat</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+                <li><a href="#contact">Kontak 24 Jam</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="express-badge"><i class="fas fa-stopwatch"></i> SIAP PAKAI DALAM 2 JAM</div>
+                <h1>Cuci Express <br> Kilat & Rapi</h1>
+                <p>Pakaian beres hanya <strong>2 jam</strong>! Antarkan sekarang, ambil dalam waktu 120 menit. Laundry tercepat untuk harimu yang padat.</p>
+                <div class="timer-feature">
+                    <i class="fas fa-hourglass-half"></i>
+                    <span><strong>Garansi Selesai ≤ 2 jam</strong> atau GRATIS!</span>
+                </div>
+                <div style="margin-top: 32px;">
+                    <a href="#calculator" class="btn"><i class="fas fa-calculator"></i> Hitung Biaya Sekarang</a>
+                    <a href="#contact" class="btn btn-outline" style="margin-left: 12px;"><i class="fab fa-whatsapp"></i> Order via WA</a>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="https://cdn-icons-png.flaticon.com/512/10389/10389929.png" alt="Laundry Express cepat">
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="services">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2>⚡ Layanan Kilat FreshLaundry Express</h2>
+                <div class="section-sub">Semua layanan berorientasi kecepatan & hasil maksimal</div>
+            </div>
+            <div class="services-grid">
+                <div class="card">
+                    <i class="fas fa-wind"></i>
+                    <h3>Express 2 Jam</h3>
+                    <p>Cuci kering + setrika, siap pakai dalam 2 jam. Tanpa antri.</p>
+                    <div class="price">Rp 12.000/kg</div>
+                    <div class="express-tag"><i class="fas fa-clock"></i> 2 jam selesai</div>
+                </div>
+                <div class="card">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>Cuci Setrika Kilat</h3>
+                    <p>Rapih & wangi, bisa diambil 3 jam (reguler) atau upgrade 2 jam.</p>
+                    <div class="price">Rp 10.000/kg</div>
+                    <div class="express-tag">+ Rp 2000/kg jadi 2 jam</div>
+                </div>
+                <div class="card">
+                    <i class="fas fa-bed"></i>
+                    <h3>Bed Cover Express</h3>
+                    <p>Layanan khusus sprei & bedcover siap dalam 3 jam.</p>
+                    <div class="price">Rp 18.000/kg</div>
+                    <div class="express-tag">2 jam express +5000</div>
+                </div>
+                <div class="card">
+                    <i class="fas fa-motorcycle"></i>
+                    <h3>Pickup Antar Kilat</h3>
+                    <p>Driver kami datang <20 menit. Antar balik gratis (min 6kg).</p>
+                    <div class="price">Gratis ongkir</div>
+                    <div class="express-tag">24/7 tersedia</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kalkulator -->
+    <section id="calculator">
+        <div class="container calculator">
+            <div style="text-align: center;">
+                <h2>⏱️ Kalkulator Laundry 2 JAM ⏱️</h2>
+                <div class="section-sub">Estimasi biaya layanan SIAP PAKAI dalam 2 jam</div>
+            </div>
+            <div class="calc-box">
+                <div class="form-group">
+                    <label><i class="fas fa-bolt"></i> Pilih Layanan Express (2 Jam Jadi)</label>
+                    <select id="serviceType">
+                        <option value="12000">Express 2 Jam (Cuci+Setrika) - 12.000/kg</option>
+                        <option value="10000">Cuci Setrika Reguler (3-4 jam) - 10.000/kg</option>
+                        <option value="18000">Bed Cover Express 3 Jam - 18.000/kg</option>
+                        <option value="15000">Dry Cleaning Kilat - 15.000/kg</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-weight-hanging"></i> Berat Cucian (kg)</label>
+                    <input type="number" id="weight" value="3" step="0.5" min="1">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-leaf"></i> Tambah Deterjen Anti Bakteri + Pewangi Premium</label>
+                    <select id="extraPerfume">
+                        <option value="0">Tidak (standar)</option>
+                        <option value="7000">Ya + Rp 7.000 (wangi tahan lama)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-gem"></i> Prioritas Super Express (1 Jam)</label>
+                    <select id="superExpress">
+                        <option value="0">Tidak, 2 jam sudah ok</option>
+                        <option value="15000">Ya! + Rp 15.000 (1 jam selesai)</option>
+                    </select>
+                </div>
+                <div id="totalDisplay" class="total-price">Total: Rp 0</div>
+                <button class="btn" id="calculateBtn" style="width:100%; background:#d35400;"><i class="fas fa-sync-alt"></i> Hitung Ulang</button>
+                <div class="order-note">
+                    <i class="fas fa-stopwatch"></i> Dijamin siap <strong>dalam 2 jam</strong> setelah laundry diproses (kecuali ambil reguler). <br>
+                    Antar-jemput kilat tersedia 06.00 - 22.00.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2>🔥 Pelanggan Puas dengan Kecepatan Kami</h2>
+                <div class="section-sub">Ribuan pesanan express selesai tepat waktu</div>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <p>"Benar-benar 2 jam jadi! Baju langsung wangi dan setrikaan rapi. Nomor satu."</p>
+                    <div class="customer">— Anita, Karyawan</div>
+                </div>
+                <div class="testi-card">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <p>"Butuh kemeja untuk meeting dadakan, FreshLaundry Express solusinya. Super recomended!"</p>
+                    <div class="customer">— Dimas P.</div>
+                </div>
+                <div class="testi-card">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    <p>"Fitur antar jemput cepat, laundry express 2 jam sangat membantu bisnis catering saya."</p>
+                    <div class="customer">— Rina, Pengusaha</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>FreshLaundry Express</h3>
+                    <p>Laundry kilat #1 di kota Anda. Siap pakai dalam 2 jam, garansi kepuasan.</p>
+                    <p><i class="fas fa-tachometer-alt"></i> Operasional 24 Jam untuk dropzone tertentu</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Kontak Darurat / Order</h3>
+                    <p><i class="fab fa-whatsapp"></i> +62 812 8888 9999 (CS Express)</p>
+                    <p><i class="fas fa-phone-alt"></i> Call Center: 1500-789</p>
+                    <p><i class="fas fa-envelope"></i> express@freshlaundry.com</p>
+                </div>
+                <div class="footer-col social">
+                    <h3>Media Sosial</h3>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-whatsapp"></i>
+                    <p style="margin-top: 15px;">Follow untuk promo express 1 jam gratis!</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 FreshLaundry Express - Layanan 2 Jam Jadi | Cepat, Bersih, Wangi</p>
+            </div>
+        </div>
+    </footer>
+</main>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
